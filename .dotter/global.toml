@@ -1,0 +1,14 @@
+[helpers]
+
+[default]
+depends = []
+
+[default.files]
+"zed.json" = "~/.config/zed/settings.json"
+cosmic_custom_shortcuts = "~/.config/cosmic/com.system76.CosmicSettings.Shortcuts/v1/custom"
+"fish/config.fish" = "~/.config/fish/config.fish"
+
+[default.variables]
+
+[settings]
+default_target_type = "automatic"
